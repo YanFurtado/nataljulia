@@ -40,11 +40,9 @@ const TEXTOS = {
 
   // Cada linha entre aspas é um parágrafo da carta.
   carta: [
-    "Júlia,",
-    "Esse ano não deu pra comprar presente, então passei a véspera de Natal fazendo esse site pra você.",
-    "Os vales da árvore são de verdade, pode cobrar.",
-    "Obrigado por estar comigo. Gosto da gente no avião, na praia, na festa, e gosto também quando a gente só fica deitado sem fazer nada.",
-    "Te amo. Feliz Natal!",
+    "Oi, meu amor. Mais um Natal chegando e eu aqui, usando a IA para criar mais um presente enquanto ainda não consigo te entregar o mundo inteiro em cada data. Mas eu tenho um sonho muito claro, que é o Natal virar a maior tradição da nossa família, um dia cheio de luz em que a gente construa as melhores memórias para os nossos filhos.",
+    "Esse foi, sem dúvida, o ano mais difícil da minha vida até agora. Ainda assim, eu não tive tanto medo porque você sempre teve o dom de me acalmar, me ajudar a achar o ritmo e me fazer enxergar o que precisava ser corrigido. Com fé em Deus, vamos atravessar tudo isso, porque a gente não é mais um só, somos eu e você contra o mundo. Nunca esqueça disso.",
+    "Eu te amo demais. Obrigado por ter paciência com o meu jeito às vezes complicado; eu tô aprendendo, todos os dias, a amar e viver melhor com você.",
   ],
 
   final: "Te amo, Júlia",

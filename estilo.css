@@ -162,7 +162,7 @@ h1 { position: relative; padding-top: 19svh; font-weight: 400; }
 #carta-texto p { margin-bottom: var(--linha); }
 #carta-texto .assina { font-size: 1.5em; margin: 0; }
 #carta-texto span { opacity: 0; }
-.lida #carta-texto span { animation: escreve .12s calc(.6s + var(--i) * .1s) forwards; }
+.lida #carta-texto span { animation: escreve .12s calc(.6s + var(--i) * .07s) forwards; }
 @keyframes escreve { to { opacity: 1; } }
 
 /* ---------- final ---------- */
