@@ -14,7 +14,8 @@ function criar(tag, attrs = {}, pai) {
 document.querySelectorAll("[data-nome]").forEach((e) => (e.textContent = TEXTOS.nome));
 $("#final-texto").textContent = TEXTOS.final;
 
-[...TEXTOS.nome].forEach((letra, i) => {
+$("#capa-nome").textContent = TEXTOS.letreiro;
+[...TEXTOS.letreiro].forEach((letra, i) => {
   const s = document.createElement("span");
   s.textContent = letra;
   s.style.setProperty("--i", i);

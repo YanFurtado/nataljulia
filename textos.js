@@ -5,6 +5,7 @@
 
 const TEXTOS = {
   nome: "Júlia",
+  letreiro: "Falcão", // o nome pendurado na capa
   assinatura: "Yan",
 
   // Data em que vocês começaram a namorar, no formato "2024-06-12".
