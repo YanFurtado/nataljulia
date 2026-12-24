@@ -1,7 +1,7 @@
 const $ = (s) => document.querySelector(s);
 const SVG = "http://www.w3.org/2000/svg";
 const poucoMovimento = matchMedia("(prefers-reduced-motion: reduce)").matches;
-const CORES = ["#ffd98a", "#ff7468", "#7fd8b4", "#f4faf8", "#ffb84d"];
+const CORES = ["#f6b92b", "#ff8fa3", "#58cf98", "#fffdf8", "#ff6b57"];
 
 function criar(tag, attrs = {}, pai) {
   const el = document.createElementNS(SVG, tag);
@@ -26,6 +26,8 @@ TEXTOS.fotos.forEach((f) => {
   fig.className = "foto";
   const img = new Image();
   img.onload = () => fig.classList.add(img.naturalWidth > img.naturalHeight ? "deitada" : "em-pe");
+  img.loading = "lazy";
+  if (f.foco) img.style.objectPosition = f.foco;
   img.src = f.arquivo;
   img.alt = f.descricao;
   const leg = document.createElement("figcaption");
@@ -98,7 +100,7 @@ function explodir(x, y, n = 70, forca = 6) {
   }
 }
 function coracao(x, y, escala = 0.32) {
-  const n = poucoMovimento ? 40 : 90, cor = Math.random() < 0.5 ? "#ff7468" : "#ffd98a";
+  const n = poucoMovimento ? 40 : 90, cor = ["#f6b92b", "#fbc6cd", "#fffdf8"][Math.floor(Math.random() * 3)];
   for (let i = 0; i < n; i++) {
     const t = (i / n) * Math.PI * 2;
     const hx = 16 * Math.sin(t) ** 3;
@@ -279,7 +281,7 @@ TEXTOS.vales.slice(0, LUGARES.length).forEach((vale, i, todos) => {
     const jaCompleta = abertos.size === todos.length;
     abertos.add(i);
     const faltam = todos.length - abertos.size;
-    $("#arvore-dica").textContent = faltam ? `${faltam === 1 ? "Falta" : "Faltam"} ${faltam}.` : "Árvore acesa. Os vales não têm validade.";
+    $("#arvore-dica").textContent = faltam ? `${faltam === 1 ? "Falta" : "Faltam"} ${faltam}.` : "Acendeu tudo! Os vales não vencem.";
     if (!faltam && !jaCompleta) {
       $(".arvore").classList.add("completa");
       const e = $("#estrela").getBoundingClientRect();
