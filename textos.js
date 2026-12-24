@@ -23,7 +23,6 @@ const TEXTOS = {
     { arquivo: "fotos/vermelho.jpg", descricao: "Você de vestido vermelho ao meu lado", legenda: "esse vestido vermelho, meu Deus", foco: "50% 100%" },
     { arquivo: "fotos/garfield.jpg", descricao: "Você me abraçando com a máscara do Garfield", legenda: "eu, você e o Garfield", foco: "50% 0%" },
     { arquivo: "fotos/noite.jpg", descricao: "Nós dois sorrindo à noite", legenda: "escura, mas a gente saiu bem", foco: "50% 100%" },
-    { arquivo: "fotos/tres-e-quinze.jpg", descricao: "Nosso beijo em uma tela de celular marcando 03:15", legenda: "03:15 da manhã", foco: "50% 21%" },
     { arquivo: "fotos/pertinho.jpg", descricao: "Nossos olhos bem de perto", legenda: "Só os Zoios", foco: "50% 80%" },
     { arquivo: "fotos/careta.jpg", descricao: "Você fazendo careta", legenda: "Sexy sem ser vulgar", foco: "50% 50%" },
     { arquivo: "fotos/2.jpg", descricao: "Nosso beijo na beira do rio", legenda: "beijo na beira do rio", foco: "50% 82%" },
