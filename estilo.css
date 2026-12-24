@@ -167,7 +167,7 @@ h1 { position: relative; padding-top: 19svh; font-weight: 400; }
 
 /* ---------- final ---------- */
 .final { --fundo: var(--azul); min-height: 100svh; display: grid; place-content: center; justify-items: center; text-align: center; gap: 1.2rem; cursor: pointer; user-select: none; -webkit-user-select: none; }
-.final h2 { font-size: clamp(5rem, 21vw, 12rem); line-height: .85; max-width: 7ch; rotate: -3deg; }
+.final h2 { font-size: clamp(5rem, 21vw, 12rem); line-height: .85; max-width: 9ch; rotate: -3deg; }
 .final p { font: 400 2.3rem/1 var(--caneta); color: var(--mostarda); }
 
 @media (max-width: 760px) {

@@ -45,5 +45,5 @@ const TEXTOS = {
     "Eu te amo demais. Obrigado por ter paciência com o meu jeito às vezes complicado; eu tô aprendendo, todos os dias, a amar e viver melhor com você.",
   ],
 
-  final: "Te amo, Júlia",
+  final: "Te amo Meu Amor",
 };
